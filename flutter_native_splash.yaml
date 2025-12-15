@@ -1,0 +1,14 @@
+flutter_native_splash:
+
+  image: assets/images/splash_image.png
+  branding: assets/images/branding.png
+  image_dark: assets/images/splash_image.png
+  color: "#202020"
+  android_12:
+
+    image: assets/images/splash_image.png
+    image_dark: assets/images/splash_image.png
+    branding: assets/images/branding.png
+#    branding_dark: assets/dart_dark.png
+
+  web: false
