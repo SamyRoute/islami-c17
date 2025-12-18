@@ -9,6 +9,16 @@
 # packages, and plugins designed to encourage good coding practices.
 include: package:flutter_lints/flutter.yaml
 
+analyzer:
+  exclude:
+    - "build/**"
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+  errors:
+    missing_required_param: error
+    missing_return: error
+    todo: ignore
+
 linter:
   # The lint rules applied to this project can be customized in the
   # section below to disable rules from the `package:flutter_lints/flutter.yaml`
@@ -21,8 +31,31 @@ linter:
   # `// ignore_for_file: name_of_lint` syntax on the line or in the file
   # producing the lint.
   rules:
-    # avoid_print: false  # Uncomment to disable the `avoid_print` rule
-    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
+    # Stylistic Choices
+    - prefer_single_quotes
+    - sort_child_properties_last
+    - sort_constructors_first
+    - sort_unnamed_constructors_first
+    - prefer_expression_function_bodies
+    - always_declare_return_types
+    - lines_longer_than_80_chars: false # Set to false to allow longer lines (like 100)
+
+    # Effective Dart
+    - prefer_final_locals
+    - prefer_final_in_for_each
+    - avoid_void_async
+    - unawaited_futures
+    - await_only_futures
+    - unnecessary_await_in_return
+    
+    # Error Prone
+    - cancel_subscriptions
+    - close_sinks
+    - avoid_print
+    - avoid_unnecessary_containers
+    - prefer_const_constructors
+    - prefer_const_literals_to_create_immutables
+    - prefer_const_declarations
 
 # Additional information about this file can be found at
 # https://dart.dev/guides/language/analysis-options
