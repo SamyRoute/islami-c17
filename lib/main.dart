@@ -11,6 +11,18 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      darkTheme: ThemeData(),
+      theme: ThemeData(
+        textTheme: TextTheme(
+          headlineMedium: TextStyle(
+            fontFamily: "Janna LT",
+            color: Colors.white,
+            fontSize: 16,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+      ),
+      themeMode: ThemeMode.light,
       initialRoute: HomeScreen.routeName,
       debugShowCheckedModeBanner: false,
       routes: {HomeScreen.routeName: (_) => HomeScreen()},

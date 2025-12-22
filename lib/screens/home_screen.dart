@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:islami_c17/screens/quran_tab/quran_tab_content.dart';
 import 'package:islami_c17/utils/app_assets.dart';
 import 'package:islami_c17/utils/app_colors.dart';
 
@@ -17,7 +18,7 @@ class _HomeScreenState extends State<HomeScreen> {
     TabInfo(
       iconPath: AppAssets.quranIcon,
       backgroundImage: "assets/images/Background.png",
-      content: Container(),
+      content: QuranTabContent(),
       label: "Quran",
     ),
     TabInfo(
@@ -80,7 +81,12 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
         ),
-        body: tabs[selectedIndex].content,
+        body: Column(
+          children: [
+            Image.asset(AppAssets.headerImage),
+            tabs[selectedIndex].content,
+          ],
+        ),
       ),
     ],
   );
