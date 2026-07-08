@@ -5,11 +5,17 @@ import 'package:islami_c17/utils/app_colors.dart';
 import '../../utils/app_text_styles.dart';
 
 class SearchField extends StatelessWidget {
-  const SearchField({super.key});
+  final void Function(String)? onChanged;
+
+  const SearchField({super.key, this.onChanged});
 
   @override
   Widget build(BuildContext context) {
     return TextField(
+      onChanged: (text) {
+        onChanged!(text);
+      },
+      style: AppTextStyles.bold20white,
       decoration: InputDecoration(
         prefixIcon: Image.asset(
           AppAssets.quranIcon,

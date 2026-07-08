@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:islami_c17/models/test_mixin.dart';
 import 'package:islami_c17/screens/quran_tab/quran_tab_content.dart';
 import 'package:islami_c17/utils/app_assets.dart';
 import 'package:islami_c17/utils/app_colors.dart';
+
+import 'hadeeth_tab/hadeeth_tab_content.dart';
 
 class HomeScreen extends StatefulWidget {
   HomeScreen({super.key});
@@ -12,7 +15,7 @@ class HomeScreen extends StatefulWidget {
   State<HomeScreen> createState() => _HomeScreenState();
 }
 
-class _HomeScreenState extends State<HomeScreen> {
+class _HomeScreenState extends State<HomeScreen> with Logger {
   int selectedIndex = 0;
   final List<TabInfo> tabs = [
     TabInfo(
@@ -24,7 +27,7 @@ class _HomeScreenState extends State<HomeScreen> {
     TabInfo(
       iconPath: AppAssets.hadeethIcon,
       backgroundImage: "assets/images/Background.png",
-      content: Container(),
+      content: HadeethTabContent(),
       label: "Hadeeth",
     ),
     TabInfo(
@@ -46,6 +49,8 @@ class _HomeScreenState extends State<HomeScreen> {
       label: "Time",
     ),
   ];
+
+
 
   @override
   Widget build(BuildContext context) => Stack(

@@ -15,6 +15,24 @@ class AppTextStyles {
     fontSize: 20,
     fontWeight: FontWeight.bold,
   );
+  static const TextStyle bold20Primary = TextStyle(
+    fontFamily: "Janna LT",
+    color: AppColors.primaryColor,
+    fontSize: 20,
+    fontWeight: FontWeight.bold,
+  );
+  static const TextStyle bold20Grey = TextStyle(
+    fontFamily: "Janna LT",
+    color: Colors.grey,
+    fontSize: 20,
+    fontWeight: FontWeight.bold,
+  );
+  static const TextStyle bold24Primary = TextStyle(
+    fontFamily: "Janna LT",
+    color: AppColors.primaryColor,
+    fontSize: 24,
+    fontWeight: FontWeight.bold,
+  );
   static const TextStyle bold14white = TextStyle(
     fontFamily: "Janna LT",
     color: Colors.white,
